@@ -38,7 +38,8 @@ Task-Specialized Distillation</h1>
 ---
 
 ## 🚀 Updates
-- **[2026.10.22]** Fixed the FLOPs calculation logic. Previously, [calculate-flops](https://github.com/MrYxJ/calculate-flops.pytorch) omitted Attention FLOPs resulting in incorrect numbers, which has now been corrected.
+- **[2026-12-10]** [H2-DETR](https://github.com/Intellindust-AI-Lab/H2-DETR), our latest work that substantially improves small object detection while maintaining comparable inference latency to ECDet, is now open source!🚀
+- **[2026-10-22]** Fixed the FLOPs calculation logic. Previously, [calculate-flops](https://github.com/MrYxJ/calculate-flops.pytorch) omitted Attention FLOPs resulting in incorrect numbers, which has now been corrected.
 - **[2026-08-20]** Thanks to [@Apolinario](https://github.com/apolinario) from the Hugging Face open-source team for building an interactive EdgeCrafter demo on Hugging Face Spaces. Try the [Demo](https://huggingface.co/spaces/Intellindust/edgecrafter-detection).
 - **[2026-08-14]** We released the Objects365 pretrained checkpoints. Enjoy it!
 - **[2026-08-13]** EdgeCrafter has been integrated into [Intel® Geti™](https://github.com/open-edge-platform/geti): fine-tune ECDet-S/M/L/X on your own data with no code, train on Intel dGPU / iGPU / CPU, export to OpenVINO™ IR and optimized for INT8 for edge deployment.
