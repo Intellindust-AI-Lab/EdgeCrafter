@@ -220,7 +220,7 @@ class RandomZoomOut(object):
     def __call__(self, img, target):
         if random.random() < self.p:
             ratio = float(np.random.uniform(self.side_range[0], self.side_range[1], 1))
-            h, w = target['size']
+            w, h = target['size']
             pad_w = int((ratio-1) * w)
             pad_h = int((ratio-1) * h)
             padding = [pad_w, pad_h, pad_w, pad_h]
